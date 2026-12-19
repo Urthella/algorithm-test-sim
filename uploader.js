@@ -33,7 +33,7 @@ window.__one=async(k)=>{
 window.__run=async(max)=>{const log=m=>{const L=JSON.parse(localStorage.__ytlog||'[]');L.push(new Date().toTimeString().slice(0,8)+' '+m);localStorage.__ytlog=JSON.stringify(L.slice(-300));};
  window.__Q=await (await fetch('https://raw.githubusercontent.com/Urthella/algorithm-test-sim/media-tmp/queue.json?x='+Date.now())).json();
  let n=0,fails=0;while(n<max){const k=+(localStorage.__ytnext||10);if(k>=__Q.length)return 'ALLDONE';if(window.__stop)return 'STOPPED';
-  if(__slot(k).getTime()<Date.now()+20*60e3){log('SKIPPAST '+k);localStorage.__ytnext=k+1;continue;}
+  if(__slot(k).getTime()<Date.now()+15*60e3){log('SKIPPAST '+k);localStorage.__ytnext=k+1;continue;}
   let r;try{r=await __one(k);}catch(e){r='EXC '+e.message;}log(k+' '+__Q[k].f+' '+r);
   if(/^OK/.test(r)){localStorage.__ytnext=k+1;n++;fails=0;await sl(1500);continue;}
   if(r==='LIMIT')return 'LIMIT after '+n;
