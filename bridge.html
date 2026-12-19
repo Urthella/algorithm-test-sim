@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Cold Return video bridge</title></head>
+<body style="font:20px Arial;background:#111;color:#ffd23f;padding:20px">Video köprüsü açık. Bu pencereyi kapatma (küçültebilirsin).<div id="s" style="color:#ccc;margin-top:10px"></div>
+<script>
+const BASE='https://raw.githubusercontent.com/Urthella/algorithm-test-sim/media-tmp/';const O='https://www.instagram.com';
+const s=document.getElementById('s');
+window.addEventListener('message',async e=>{if(e.origin!==O||!e.data||!e.data.want)return;const f=String(e.data.want);if(!/^[a-z0-9_]+\.mp4$/.test(f))return;
+ s.textContent='indiriliyor: '+f;try{const r=await fetch(BASE+f);const b=await r.blob();e.source.postMessage({__vid:1,name:f,file:new File([b],f,{type:'video/mp4'})},O);s.textContent='gönderildi: '+f+' ('+b.size+' bayt)';}catch(err){e.source.postMessage({__vid:1,name:f,err:String(err)},O);s.textContent='hata: '+err;}});
+if(window.opener)window.opener.postMessage({__ready:1},O);
+</script></body></html>
