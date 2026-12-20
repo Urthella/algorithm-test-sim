@@ -33,7 +33,7 @@ window.__one=async(k)=>{
 window.__run=async(max)=>{const log=m=>{const L=JSON.parse(localStorage.__ytlog||'[]');L.push(new Date().toTimeString().slice(0,8)+' '+m);localStorage.__ytlog=JSON.stringify(L.slice(-300));};
  window.__Q=await (await fetch('https://raw.githubusercontent.com/Urthella/algorithm-test-sim/media-tmp/queue2.json?x='+Date.now())).json();
  const done=new Set(JSON.parse(localStorage.__ytdone||'[]'));const save=()=>localStorage.__ytdone=JSON.stringify([...done]);
- let n=0,fails=0;while(n<max){const pk=localStorage.__ydpick||'';__Q.forEach(q=>{if(q.vote&&pk&&q.vote!==pk)done.add(q.f);});const k=__Q.findIndex(q=>!done.has(q.f)&&(!q.vote||q.vote===pk));if(k<0)return 'ALLDONE';if(window.__stop)return 'STOPPED';
+ let n=0,fails=0;while(n<max){const PK=g=>(g==='yd'?localStorage.__ydpick:localStorage['__pick_'+g])||'';__Q.forEach(q=>{const pk=PK(q.group||'yd');if(q.vote&&pk&&q.vote!==pk)done.add(q.f);});const k=__Q.findIndex(q=>!done.has(q.f)&&(!q.vote||q.vote===PK(q.group||'yd')));if(k<0)return 'ALLDONE';if(window.__stop)return 'STOPPED';
   if(__slot(k).getTime()<Date.now()+15*60e3){log('SKIPPAST '+__Q[k].f);done.add(__Q[k].f);save();continue;}
   let r;try{r=await __one(k);}catch(e){r='EXC '+e.message;}log(k+' '+__Q[k].f+' '+r);
   if(/^OK/.test(r)){done.add(__Q[k].f);save();n++;fails=0;await sl(1500);continue;}
