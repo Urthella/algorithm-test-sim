@@ -15,10 +15,10 @@ window.__one=async(k)=>{
  const it=__Q[k];const when=__slot(k);const mon=MON[when.getMonth()]+' '+when.getFullYear();const tstr=String(when.getHours()).padStart(2,'0')+':00';
  let inp=picker();if(!inp)await closeDlg();
  for(let a=0;a<4&&!inp;a++){inp=picker();if(inp)break;let mi=menuItem();if(!mi){const cr=[...document.querySelectorAll('ytcp-button')].find(e=>vis(e)&&(e.innerText||'').trim()==='Oluştur');cr&&cr.click();mi=await wait(menuItem,4000);}if(mi){mi.click();inp=await wait(picker,6000);}if(!inp)await sl(1500);}
- if(!inp)return 'MENUFAIL';await sl(800);
+ if(!inp)return /Günlük yükleme sınırı/.test(document.body.innerText)?'LIMIT':'MENUFAIL';await sl(800);
  const b=await (await fetch('https://raw.githubusercontent.com/Urthella/algorithm-test-sim/media-tmp/'+it.f)).blob();const f=new File([b],it.f,{type:'video/mp4'});const dt=new DataTransfer();dt.items.add(f);inp.files=dt.files;inp.dispatchEvent(new Event('change',{bubbles:true}));
  const tbs=await wait(()=>{const t=[...document.querySelectorAll('ytcp-uploads-dialog #textbox')];return t.length>=2&&t;},30000);
- await sl(2500);const dtxt=document.querySelector('ytcp-uploads-dialog')?.innerText||'';if(/Günlük yükleme sınırı|daily upload limit/i.test(dtxt)){document.querySelector('ytcp-uploads-dialog #close-button')?.click();return 'LIMIT';}
+ await sl(2500);const dtxt=document.body.innerText||'';if(/Günlük yükleme sınırı|daily upload limit/i.test(dtxt)){document.querySelector('ytcp-uploads-dialog #close-button')?.click();return 'LIMIT';}
  if(!tbs)return 'NODETAILS';
  const set=(el,t)=>{el.focus();document.execCommand('selectAll',false,null);document.execCommand('insertText',false,t);};set(tbs[0],it.t);await sl(300);set(tbs[1],it.d);await sl(500);
  (await wait(()=>document.querySelector('tp-yt-paper-radio-button[name="VIDEO_MADE_FOR_KIDS_NOT_MFK"]'),8000)).click();await sl(600);
