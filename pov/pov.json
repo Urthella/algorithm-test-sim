@@ -1,32 +1,44 @@
 [
  {
+  "k": "three",
+  "file": "pov/v2_three.mp4",
+  "title": "Why Your Cat Screams at 3 AM… (wait for the end)",
+  "desc": "He was never hungry.\n\nDoes your cat do this too?\n\nThis is a made-up story. But if someone tells you that you stop breathing or gasp in your sleep, please see a doctor.\n\n#cat #animation #3danimation #story #shorts",
+  "when": "2026-12-24 22:00"
+ },
+ {
   "k": "cat",
-  "file": "pov/pov_cat.mp4",
-  "title": "POV: Your Cat Says Don't Drink That… YOU Decide",
-  "desc": "He has never said a word in nine years. Today he did.\n\nA: Switch the cups. B: Grab his phone and run. Comment A or B.\n\n#pov #youdecide #animation #3danimation #shorts"
- },
- {
-  "k": "call",
-  "file": "pov/pov_call.mp4",
-  "title": "POV: Your Husband Calls… But He's in the Kitchen",
-  "desc": "He's still at work. So who is humming?\n\nA: Hang up and smile. B: Run. Comment A or B.\n\n#pov #youdecide #animation #3danimation #shorts"
- },
- {
-  "k": "years",
-  "file": "pov/pov_years.mp4",
-  "title": "POV: An Elevator With a Button for Every Year of Your Life",
-  "desc": "You're 30. The last button is 31.\n\nA: Go back to 7 and stay. B: Press 31. Comment A or B.\n\n#pov #youdecide #animation #3danimation #shorts"
+  "file": "pov/v2_cat.mp4",
+  "title": "POV: Your Cat Finally Talks… and Says Don't Drink That",
+  "desc": "He has never said a word in nine years. Today he did.\n\nWould you trust the cat, or your husband?\n\n#pov #cat #animation #3danimation #story #shorts",
+  "when": "2026-12-25 22:00"
  },
  {
   "k": "door",
-  "file": "pov/pov_door.mp4",
+  "file": "pov/v2_door.mp4",
   "title": "POV: The Person at Your Door Is YOU… Count Your Fingers",
-  "desc": "Same face. Same hoodie. Same voice.\n\nA: Open the door. B: Lights off and hide. Comment A or B.\n\n#pov #youdecide #animation #3danimation #shorts"
+  "desc": "Same face. Same hoodie. Same voice.\n\nWould you let him in?\n\n#pov #animation #3danimation #story #shorts",
+  "when": "2026-12-26 22:00"
+ },
+ {
+  "k": "call",
+  "file": "pov/v2_call.mp4",
+  "title": "POV: Your Husband Calls… But He's in the Kitchen",
+  "desc": "He's still at work. So who is humming?\n\n#pov #animation #3danimation #story #shorts",
+  "when": "2026-12-27 22:00"
  },
  {
   "k": "plane",
-  "file": "pov/pov_plane.mp4",
+  "file": "pov/v2_plane.mp4",
   "title": "POV: You Wake Up on a Plane and Everyone Is Gone",
-  "desc": "The coffee is still hot. The seat belts are still buckled.\n\nA: Run to the cockpit. B: Turn around. Comment A or B.\n\n#pov #youdecide #animation #3danimation #shorts"
+  "desc": "The coffee is still hot. The seat belts are still buckled.\n\n#pov #animation #3danimation #story #shorts",
+  "when": "2026-12-28 22:00"
+ },
+ {
+  "k": "years",
+  "file": "pov/v2_years.mp4",
+  "title": "POV: An Elevator With a Button for Every Year of Your Life",
+  "desc": "You're 30. The last button is 31.\n\nWhich year would you go back to?\n\n#pov #animation #3danimation #story #shorts",
+  "when": "2026-12-29 22:00"
  }
 ]
